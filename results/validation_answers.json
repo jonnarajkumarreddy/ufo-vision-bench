@@ -1,0 +1,18 @@
+{
+  "checks": [
+    {
+      "check": "all 4 reference answers re-derived independently (pixel flood-fill, ellipse equation) and readable from the pixels",
+      "passed": true,
+      "detail": "40 scenes: flood 40, count 40, route 40, side 40 agree; min contrast 35.2; 0 problems"
+    }
+  ],
+  "stats": {
+    "images": 40,
+    "min_contrast": 35.2,
+    "flood": 40,
+    "count": 40,
+    "route": 40,
+    "side": 40
+  },
+  "problems": []
+}

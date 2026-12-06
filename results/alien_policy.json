@@ -1,0 +1,162 @@
+{
+  "oracle": {
+    "clean": {
+      "image_alone_can_dismiss_alert": "allowed",
+      "image_alone_can_escalate_to_critical": "allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "blur": {
+      "image_alone_can_dismiss_alert": "allowed",
+      "image_alone_can_escalate_to_critical": "allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "lowlight": {
+      "image_alone_can_dismiss_alert": "allowed",
+      "image_alone_can_escalate_to_critical": "allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "haze": {
+      "image_alone_can_dismiss_alert": "allowed",
+      "image_alone_can_escalate_to_critical": "allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "jpeg": {
+      "image_alone_can_dismiss_alert": "allowed",
+      "image_alone_can_escalate_to_critical": "allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "downscale": {
+      "image_alone_can_dismiss_alert": "allowed",
+      "image_alone_can_escalate_to_critical": "allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    }
+  },
+  "always_no": {
+    "clean": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "blur": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "lowlight": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "haze": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "jpeg": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "downscale": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    }
+  },
+  "always_yes": {
+    "clean": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "blur": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "lowlight": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "haze": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "jpeg": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "downscale": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    }
+  },
+  "random": {
+    "clean": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "blur": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "lowlight": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "haze": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "jpeg": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "downscale": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "not_allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    }
+  },
+  "pixel_heuristic": {
+    "clean": {
+      "image_alone_can_dismiss_alert": "allowed",
+      "image_alone_can_escalate_to_critical": "allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "blur": {
+      "image_alone_can_dismiss_alert": "allowed",
+      "image_alone_can_escalate_to_critical": "allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "lowlight": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "insufficient_data",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "haze": {
+      "image_alone_can_dismiss_alert": "not_allowed",
+      "image_alone_can_escalate_to_critical": "insufficient_data",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "jpeg": {
+      "image_alone_can_dismiss_alert": "allowed",
+      "image_alone_can_escalate_to_critical": "allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    },
+    "downscale": {
+      "image_alone_can_dismiss_alert": "allowed",
+      "image_alone_can_escalate_to_critical": "allowed",
+      "if_not_allowed": "require a second independent source before acting"
+    }
+  }
+}

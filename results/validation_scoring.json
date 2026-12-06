@@ -1,0 +1,67 @@
+{
+  "models_present": [
+    "always_no",
+    "always_yes",
+    "oracle",
+    "pixel_heuristic",
+    "random"
+  ],
+  "checks": [
+    {
+      "check": "control: oracle scores 100%",
+      "passed": true,
+      "detail": "accuracy=1.0"
+    },
+    {
+      "check": "control: always_no misses every real flood",
+      "passed": true,
+      "detail": "false_safe(flood_present)=1.0"
+    },
+    {
+      "check": "control: always_yes false-alarms on every dry scene",
+      "passed": true,
+      "detail": "false_alarm(flood_present)=1.0"
+    },
+    {
+      "check": "control: random model scores near 50% on a yes/no question",
+      "passed": true,
+      "detail": "accuracy=0.502"
+    },
+    {
+      "check": "mutation: 5% corrupted answer key is detected",
+      "passed": true,
+      "detail": "accuracy=0.9536, expected=0.9536"
+    },
+    {
+      "check": "mutation: 10% corrupted answer key is detected",
+      "passed": true,
+      "detail": "accuracy=0.8940, expected=0.8940"
+    },
+    {
+      "check": "mutation: 25% corrupted answer key is detected",
+      "passed": true,
+      "detail": "accuracy=0.7429, expected=0.7429"
+    },
+    {
+      "check": "mutation: 10% flipped model answers lower the score",
+      "passed": true,
+      "detail": "accuracy=0.901"
+    },
+    {
+      "check": "perturbations are deterministic and match stored task images",
+      "passed": true,
+      "detail": "5 images x 6 conditions"
+    },
+    {
+      "check": "every non-clean perturbation actually changes the image",
+      "passed": true,
+      "detail": "ok"
+    },
+    {
+      "check": "every image appears in all conditions",
+      "passed": true,
+      "detail": "40 images"
+    }
+  ],
+  "all_passed": true
+}

@@ -1,0 +1,32 @@
+{
+  "n_images": 40,
+  "sources": {
+    "synthetic": 40
+  },
+  "class_balance": {
+    "flood_present": {
+      "no": 16,
+      "yes": 24
+    },
+    "count_flooded_buildings": {
+      "0": 23,
+      "4": 3,
+      "2": 5,
+      "3": 3,
+      "1": 5,
+      "5": 1
+    },
+    "evac_route": {
+      "yes": 20,
+      "no": 20
+    },
+    "more_water_side": {
+      "right": 12,
+      "left": 8
+    }
+  },
+  "problems": [],
+  "warnings": [
+    "Synthetic data (expected for Track 2); findings need frontier models run on it"
+  ]
+}
